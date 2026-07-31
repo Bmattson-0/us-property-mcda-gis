@@ -1,0 +1,30 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.token
+
+# Database and backup artifacts
+*.dump
+*.backup
+*.sql.gz
+backups/*
+!backups/.gitkeep
+
+# Logs and runtime data
+*.log
+logs/*
+data/*
+volumes/*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary inventory files that may contain identifying details
+artifacts/private/*
