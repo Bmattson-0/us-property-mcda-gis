@@ -2,7 +2,7 @@
 
 ## Problem statement
 
-Real-estate comparisons are often fragmented across listing sites, spreadsheets, and isolated regional statistics. This project will create a reproducible GIS platform that evaluates locations using transparent, user-adjustable criteria.
+Real-estate comparisons are often fragmented across listing sites, spreadsheets, and isolated regional statistics. This project will create a reproducible GIS platform that evaluates locations using transparent, user-adjustable criteria. Personally I also wanted a comprehensive country wide data analysis of property values, property sizes, and home square footage to get a holistic view of the United States and determine the averages of these values across various states. 
 
 ## Primary objective
 

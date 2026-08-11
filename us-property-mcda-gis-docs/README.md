@@ -19,7 +19,7 @@ A self-hosted, web-based geospatial decision-support platform for comparing Unit
 
 | Phase | Description | Status |
 |---|---|---|
-| 0 | Hardware audit and Ubuntu Server installation | In progress |
+| 0 | Hardware audit and Ubuntu Server installation | Complete |
 | 1 | Docker, network, Cloudflare Tunnel | Not started |
 | 2 | PostGIS schema and role design | Not started |
 | 3 | Geography ingestion | Not started |

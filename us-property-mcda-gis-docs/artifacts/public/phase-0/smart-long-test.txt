@@ -1,0 +1,10 @@
+smartctl 7.5 2025-04-30 r5714 [x86_64-linux-7.0.0-28-generic] (local build)
+Copyright (C) 2002-25, Bruce Allen, Christian Franke, www.smartmontools.org
+
+=== START OF READ SMART DATA SECTION ===
+SMART Self-test log structure revision number 1
+Num  Test_Description    Status                  Remaining  LifeTime(hours)  LBA_of_first_error
+# 1  Extended offline    Completed: read failure       70%      9488         636460786
+# 2  Extended offline    Completed: read failure       70%      9477         636460786
+# 3  Short offline       Completed without error       00%      9476         -
+

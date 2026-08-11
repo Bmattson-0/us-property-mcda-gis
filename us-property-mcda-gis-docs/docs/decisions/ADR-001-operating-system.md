@@ -49,3 +49,21 @@ Install Ubuntu Server 26.04 LTS amd64. Fall back to Ubuntu Server 24.04 LTS only
 
 - Newer release has less field history than 24.04
 - Legacy hardware behavior must be validated
+
+### Follow up actions
+
+Approval criteria for installation
+
+I would approve this drive for the initial Ubuntu installation when all of the following are true:
+
+SMART overall health says PASSED.
+Short test says Completed without error.
+Extended test says Completed without error.
+Reallocated_Sector_Ct is zero.
+Current_Pending_Sector is zero.
+Offline_Uncorrectable is zero.
+The disk remains consistently visible in BIOS and Linux.
+No repeated SATA resets or I/O errors appear.
+UDMA_CRC_Error_Count does not increase after the cable/port change.
+
+A nonzero CRC count may represent errors accumulated from an old cable. Record the number before and after testing; an increasing count is the concern.

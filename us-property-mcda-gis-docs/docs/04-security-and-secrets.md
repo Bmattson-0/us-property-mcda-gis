@@ -18,7 +18,7 @@ Never publish:
 
 - Internal service names
 - Docker network names
-- Sanitized private-IP examples such as `192.168.1.50`
+- Sanitized private-IP examples such as `192.168.1.50` may still use [ip-redact]
 - `.env.example` with placeholders
 - Public application hostname
 - SQL schema definitions without credentials
